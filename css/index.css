@@ -1,0 +1,90 @@
+body {
+    color: var(--bs-white);
+    background-color: var(--bs-black);
+}
+
+.logo {
+    width: 50px;
+}
+
+.navbar {
+    color: var(--bs-black) !important;
+    background-color: var(--bs-white);
+
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    transition: var(--bs-offcanvas-transition);
+}
+
+.nav-menu {
+    z-index: 100;
+}
+
+/*! js when click in btn add navbar-translate */
+/* .navbar-translate{
+    transition: var(--bs-offcanvas-transition);
+    transform: translateX(250px);
+} */
+
+.offcanvas {
+    color: var(--bs-white);
+    background-color: var(--bs-black);
+    width: 250px !important;
+}
+
+.offcanvas .nav-item a {
+    color: var(--bs-white);
+}
+
+.offcanvas-body {
+    overflow-y: hidden;
+}
+
+
+/* & =====================================================================  */
+/* & =====================================================================  */
+/* & =====================================================================  */
+
+img {
+    vertical-align: middle;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+figcaption {
+    width: 100%;
+    height: 100%;
+    background-color: #f9f6f6ca;
+    position: absolute;
+    top: 100%;
+    transition: .5s;
+}
+
+figure:hover figcaption {
+    top: 0;
+}
+
+.line-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* & =====================================================================  */
+/* & =====================================================================  */
+/* & =====================================================================  */
+
+.search .form-control {
+    color: #f9f6f6ca !important;
+    background-color: transparent !important;
+}
+
+.search .form-control::placeholder {
+    color: #f9f6f6ca !important;
+}

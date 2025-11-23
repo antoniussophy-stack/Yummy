@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/logo.png">
+    <title>Yummy</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <nav class="navbar min-vh-100 nav-menu slide">
+        <div class="p-1">
+            <a class="navbar-brand position-absolute top-0 m-0" href="#"><img src="./images/logo.png" class="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="position-absolute bottom-0 text-center">
+                <div class="d-flex flex-column text-center">
+                    <i class="fa-solid fa-globe m-2 fs-4"></i>
+                    <i class="fa-solid fa-share m-2 fs-4"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-start " tabindex="-1" id="offcanvasDarkNavbar"
+        aria-labelledby="offcanvasDarkNavbarLabel">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close btn-close-white exitBtn" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="links">
+                <ul class="list-unstyled overflow-hidden">
+                    <li class="py-2 position-relative cursor-pointer" id="search">Search</li>
+                    <li class="py-2 position-relative cursor-pointer" id="Categories">Categories</li>
+                    <li class="py-2 position-relative cursor-pointer" id="Area">Area</li>
+                    <li class="py-2 position-relative cursor-pointer" id="ingredients">Ingredients</li>
+                    <li class="py-2 position-relative cursor-pointer" id="Contact">Contact Us</li>
+                </ul>
+            </div>
+        </div>
+        <div class="nav-footer px-3">
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="footer">
+                <p>Copyright Â© 2019 All Rights <br>Reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="container py-5 my-1">
+            <div id="searchGroup" class="mb-5 mt-0">
+                <div class="row">
+                    <div class="col search">
+                        <input type="text" class="form-control d-none" id="searchName" placeholder="Search by name">
+                    </div>
+                    <div class="col search">
+                        <input type="text" class="form-control d-none" id="searchLetter"
+                            placeholder="search by Filter letter" maxlength="1">
+                    </div>
+                </div>
+            </div>
+            <div class="row g-3" id="rowData">
+                
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
